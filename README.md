@@ -1,5 +1,9 @@
 # THE CLOCKWORK TIDE — 4 Rooms, 12 Objects, 6 Puzzles, 1 Final Night to Light the Lamp
 
+[![make.fun · best-point-and-click-game-20261206-2000](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/huangrunxin200411-glitch/best-point-and-click-game-20261206-2000/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/huangrunxin200411-glitch/best-point-and-click-game-20261206-2000/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+
 A point-and-click adventure for the
 [make.fun best point-and-click game bounty](https://make.fun/bounty/best-point-and-click-game-20261206-2000).
 
@@ -81,3 +85,5 @@ closes or deselects, M mutes, R restarts after the win.
 
 All art is drawn in code on canvas; all sound is synthesized with
 WebAudio. No network requests, no libraries.
+
+Referral code: `5djcravp`
